@@ -1,0 +1,199 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    background-color: rgb(37, 37, 37);
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 40px;
+    align-items: center;
+}
+
+nav h3{
+    color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.menu-principal{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 15px;
+}
+
+.menu-principal a{
+    display: block;
+    padding: 10px 14px;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+li:hover{
+    background-color: rgb(83, 83, 83);
+    border-radius: 7px;
+}
+
+.submenu{
+    list-style: none;
+    display: none;
+    position: absolute;
+    background-color: rgb(83, 83, 83);
+    top: 60px;
+    padding: 10px 0;
+    min-width: 130px;
+    border-radius: 5px;
+}
+
+.dropdown:hover .submenu{
+    display: block;
+}
+
+.Inicio{
+    list-style: none;
+    display: none;
+    position: absolute;
+    background-color: rgb(83, 83, 83);
+    top: 60px;
+    min-width: 130px;
+    padding: 10px 0;
+    border-radius: 5px;
+}
+
+.menu-inicio:hover .Inicio{
+    display: block;
+}
+
+.sobre{
+    list-style: none;
+    display: none;
+    background-color: rgb(83, 83, 83);
+    position: absolute;
+    background-color: rgb(83, 83, 83);
+    top: 60px;
+    min-width: 130px;
+    padding: 10px 0;
+    border-radius: 5px;
+}
+
+.menu-sobre:hover .sobre{
+    display: block;
+}
+
+section{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around; /*mexe tudo que está na horizontal*/
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+}
+
+.formulario{
+    width: 450px;
+    display: flex;
+    justify-content: center;
+    border-radius: 7px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /*sombra no elemento*/
+    padding-bottom: 20px;
+    padding-top: 20px;
+    margin-top: 50px;
+}
+
+.itens {
+   display: flex;
+   justify-content: center;
+   flex-direction: column;
+   margin: 0 0 15px 0;
+}
+
+.btn-padrao{
+    background-color: #042e6d;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 4px;
+}
+
+.btn-senha{
+    background-color: #fcac00; /*muda a cor de fundo*/
+    color: white; /*muda a cor da letra*/
+    padding: 15px; /*espaçamento dentro do elemento*/
+    border: none;
+    border-radius: 4px; /*borda arredondada*/
+}
+
+button:hover{/*hover - muda quando passa o mouse por cima*/
+    cursor: pointer;
+
+}
+
+.btn-padrao:hover{
+    background-color: #053c8f;
+}
+
+.btn-senha:hover{
+    background-color: #faba30;
+}
+
+button{
+    font-weight: bold;
+}
+
+.itens > input, .itens > select{
+    padding: 6px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+select{
+    opacity: 0.75;
+}
+
+.btn-del-img{
+    background-color: #dc3545;
+    padding: 8px 15px;
+    border-radius: 4px;
+    border: none;
+    color: white;
+    font-size: 25px;
+}
+
+.btn-acao{
+    display: flex;
+    align-items: center;
+    width: 230px;
+    justify-content: space-between;
+}
+
+.imagem{
+    justify-self: center; /*mexe em tudo que está na vertical*/
+    display: flex;
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    border: 4px solid #4628f070;
+    padding: 50px;
+}
+
+.descricao-img{
+    text-align: center;
+    padding-top: 25px;
+    display: flex;
+    justify-content: center;
+    padding: 5%;
+}
+
+.div-img{
+    text-align: center;
+    margin-top: 50px;
+}
